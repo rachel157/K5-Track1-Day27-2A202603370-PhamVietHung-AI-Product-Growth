@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Time-to-First-Value (TTFV), hiện 22 ngày (Giả định tháng đầu: 16, 24 và 26 ngày cho 3 khoa pilot), đang màu ĐỎ (> 21 ngày).
+- Luật chạy đầu tiên: Luật 1 ⏹, vì trong số giả định tháng đầu có 2 khoa triển khai liên tiếp vượt ngưỡng 21 ngày (24 và 26 ngày) trên ≥ 2 khoa đã bàn giao học liệu (còn G1 tuy ĐỎ 3.500.000đ nhưng mới 1 tháng trên 3 khoa nên Luật 4 chưa đủ điều kiện chạy).
+- Tôi sẽ KHÔNG: Không giảm giá gói cơ bản 3,5 triệu/tháng hay kéo dài thời gian dùng thử miễn phí để bù cho việc triển khai chậm.
